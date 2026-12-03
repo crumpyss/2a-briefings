@@ -5,7 +5,7 @@
     <link>https://youtube.com/johncrumpnews</link>
     <description>Factual Second Amendment news briefings: court cases, legislation, ATF/DOJ rulemaking. Material alerts as they break plus the daily digest, with sources.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 07:51:31 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 08:07:40 -0500</lastBuildDate>
     <atom:link href="https://crumpyss.github.io/2a-briefings/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://crumpyss.github.io/2a-briefings/images/channel-logo.jpg</url>
@@ -14,6 +14,26 @@
       <width>144</width>
       <height>76</height>
     </image>
+    <item>
+      <title>Virginia State Police page now says Virginia's reciprocity agreements with 14 states are no longer in force; Virginia still recognizes permits from all states until July 1, 2027</title>
+      <link>https://youtube.com/johncrumpnews</link>
+      <description><![CDATA[<p class="feed-image"><img src="https://crumpyss.github.io/2a-briefings/images/us-capitol-west-front.jpg" alt="U.S. Capitol, west front" width="1200" height="630"></p>
+<p>The Virginia State Police updated its "Reciprocity and Recognition" page to say that Virginia's written reciprocity agreements with 14 states are "no longer in force or effect." The page names the 14 states: Alaska, Florida, Idaho, Kentucky, Mississippi, New Mexico, North Carolina, Ohio, Pennsylvania, South Carolina, South Dakota, Tennessee, Texas, and West Virginia.</p>
+<p>What the page now says: "Legislation passed by the 2026 General Assembly (Chapter 879, Acts of Assembly, 2026 regular session) requires the Office of the Attorney General to review agreements for reciprocal recognition of concealed handgun permits issued by other states to determine if the requirements and qualifications of that state's law are substantially similar to those in Virginia. If the Office of the Attorney General determines that a state's law is not substantially similar, it must revoke the agreement by December 1, 2026. ... The Office of the Attorney General has determined that none of these states have concealed permit laws substantially similar to Virginia's and the agreements are no longer in force or effect."</p>
+<p>This is a change to the page. A Wayback Machine copy captured Dec 1, 2026, at 5:57 AM ET (10:57 UTC) has no such notice. It says, "Although the law requires Virginia to grant recognition to all states that issue permits, those states may not authorize Virginia permit holders to possess a firearm in their state." The current page replaces that language and adds a new section and a Q&amp;A.</p>
+<p>Out-of-state permit holders are still recognized in Virginia for now. The page's FAQ asks whether a permit from one of the 14 states still authorizes carry in Virginia after Dec 1, and answers: "Yes, until July 1, 2027. Virginia will still recognize a valid permit or license issued by any of the 50 states, the District of Columbia, Puerto Rico, Guam, the Northern Mariana Islands, the U.S. Virgin Islands; however, that may change on July 1, 2027." The page cites Va. Code &sect;18.2-308.014 and lists the current conditions: the holder must be at least 21, carry valid photo ID, display the permit and ID on demand to an officer, and not have had a Virginia concealed handgun permit revoked.</p>
+<p>Virginia permit holders may be affected in those states. On whether a Virginia permit still works in the 14 states, the page says: "That depends on law of the state where you are carrying a concealed handgun. You should consult an attorney or law-enforcement agency in that state." Pennsylvania's Office of Attorney General page for Virginia says: "Due to Virginia's termination of an agreement between the states, there will be changes effective December 31, 2026, and July 1, 2027, relating to reciprocity between Virginia and Pennsylvania." That page does not say what the changes are.</p>
+<p>What comes next. The change comes from Senate Bill 115, approved April 13, 2026 as Chapter 879. Effective July 1, 2027, Va. Code &sect;18.2-308.014 will recognize another state's permit only if that state provides instant verification of its permits and, apart from age and weapon type, its law is "substantially similar" to Virginia's. Per the VSP page, the Attorney General must determine, before July 1, 2027, which states qualify, and State Police will publish that list on its website.</p>
+<p>Not verified: I did not find an Attorney General press release or written determination for the 14 states, or the exact date the State Police edited the page; it was after the Dec 1 5:57 AM ET archive copy. I did not confirm how each of the 14 states will treat Virginia permits, and Pennsylvania is the only one I checked.</p>
+<p>Sources: <a href="https://vsp.virginia.gov/services/firearms/reciprocity-and-recognition/">Virginia State Police, Reciprocity and Recognition (checked Dec 3, 2026)</a> | <a href="https://web.archive.org/web/20261201105736/https://vsp.virginia.gov/services/firearms/reciprocity-and-recognition/">Wayback Machine copy of the same page, Dec 1, 2026</a> | <a href="https://lis.blob.core.windows.net/files/1223044.HTML">Chapter 879, 2026 Acts of Assembly (SB 115), Virginia LIS</a> | <a href="https://www.attorneygeneral.gov/for-the-public/concealed-carry-reciprocity/">Pennsylvania Office of Attorney General, Concealed Carry Reciprocity</a></p>
+<p>Get alerts on iPhone: <a href="https://apps.apple.com/us/app/crump-alerts/id6761013812">Crump Alerts app</a></p>]]></description>
+      <pubDate>Thu, 03 Dec 2026 08:07:39 -0500</pubDate>
+      <guid isPermaLink="false">tag:crumpyss.github.io,2026:20261203T080739-virginia-state-police-page-now-says-virginia-s-reciprocity-a</guid>
+      <category>alert</category>
+      <media:content url="https://crumpyss.github.io/2a-briefings/images/us-capitol-west-front.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+      <media:thumbnail url="https://crumpyss.github.io/2a-briefings/images/us-capitol-west-front.jpg" width="1200" height="630"/>
+      <enclosure url="https://crumpyss.github.io/2a-briefings/images/us-capitol-west-front.jpg" type="image/jpeg" length="157809"/>
+    </item>
     <item>
       <title>2A Daily Digest – Dec 3, 2026</title>
       <link>https://youtube.com/johncrumpnews</link>
@@ -2973,25 +2993,6 @@ Gun Owners of America said Nov 7, 2026 that it challenged a gun-free zone at the
       <media:content url="https://crumpyss.github.io/2a-briefings/images/ca5-john-minor-wisdom-courthouse.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
       <media:thumbnail url="https://crumpyss.github.io/2a-briefings/images/ca5-john-minor-wisdom-courthouse.jpg" width="1200" height="630"/>
       <enclosure url="https://crumpyss.github.io/2a-briefings/images/ca5-john-minor-wisdom-courthouse.jpg" type="image/jpeg" length="202738"/>
-    </item>
-    <item>
-      <title>Cook County and Connecticut file SCOTUS briefs defending AR-15 bans (Viramontes / Grant)</title>
-      <link>https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/25-238.html</link>
-      <description><![CDATA[<p class="feed-image"><img src="https://crumpyss.github.io/2a-briefings/images/scotus-supreme-court-building.jpg" alt="U.S. Supreme Court building, Washington, D.C." width="1200" height="630"></p>
-<p><strong>What's new (verified on the SCOTUS docket):</strong> Cook County and Connecticut submitted their merits briefs on Wed., Oct. 21, 2026 (about 5:20 PM ET) in <em>Viramontes v. Cook County</em>, No. 25-238, consolidated with <em>Grant v. Higgins</em>, No. 25-566, the AR-15 ban cases set for argument Dec. 2, 2026. The docket lists both briefs as "submitted," not yet formally filed.</p>
-<ul>
-<li><strong>Cook County</strong> (State's Attorney Eileen O'Neill Burke, counsel of record) argues the county ordinance fits a historical tradition of regulating "unusually dangerous weapons," that the ordinance responds to dangers created by technological change, and that a weapon's popularity does not shield it from regulation. It also argues AR-15s are not in common use for any purpose that immunizes them.</li>
-<li><strong>Connecticut</strong> (AG William Tong's office, with former U.S. Solicitor General Elizabeth Prelogar of Cooley LLP as counsel of record) frames the question as whether the Second and Fourteenth Amendments guarantee a right to possess AR-15 platform rifles, argues English and state laws regulated unusually dangerous weapons, that AR-15s are unusually dangerous, and that petitioners' "common-use-only" test lacks merit.</li>
-</ul>
-<p><strong>Why it matters:</strong> These are the states' main defense of AR-15 bans before the Court's first merits case on the issue. Petitioners' reply is next; the United States has already filed in support of petitioners and asked for argument time.</p>
-<p><strong>Unverified:</strong> SAF (@2AFDN) is live-threading the briefs on X and says Cook County no longer disputes that AR-15s are "arms"; that's SAF's reading, not checked against the full brief.</p>
-<p>Sources: <a href="https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/25-238.html">SCOTUS docket 25-238</a> · <a href="https://www.supremecourt.gov/DocketPDF/25/25-238/430314/20261021172119817_25-238%20-%2025-566%20-%20Brief.pdf">Cook County brief (PDF)</a> · <a href="https://www.supremecourt.gov/DocketPDF/25/25-238/430313/20261021172016170_Grant%20v.%20Higgins%20-%20Connecticut%20Response%20Brief.pdf">Connecticut brief (PDF)</a> · <a href="https://x.com/2AFDN/status/2113020984068653405">SAF thread on X</a></p>]]></description>
-      <pubDate>Wed, 21 Oct 2026 18:31:37 -0400</pubDate>
-      <guid isPermaLink="false">tag:crumpyss.github.io,2026:20261021T183137-cook-county-and-connecticut-file-scotus-briefs-defending-ar</guid>
-      <category>alert</category>
-      <media:content url="https://crumpyss.github.io/2a-briefings/images/scotus-supreme-court-building.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-      <media:thumbnail url="https://crumpyss.github.io/2a-briefings/images/scotus-supreme-court-building.jpg" width="1200" height="630"/>
-      <enclosure url="https://crumpyss.github.io/2a-briefings/images/scotus-supreme-court-building.jpg" type="image/jpeg" length="200938"/>
     </item>
   </channel>
 </rss>
