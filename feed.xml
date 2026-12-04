@@ -5,7 +5,7 @@
     <link>https://youtube.com/johncrumpnews</link>
     <description>Factual Second Amendment news briefings: court cases, legislation, ATF/DOJ rulemaking. Material alerts as they break plus the daily digest, with sources.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 14:49:42 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 14:50:03 -0500</lastBuildDate>
     <atom:link href="https://crumpyss.github.io/2a-briefings/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://crumpyss.github.io/2a-briefings/images/channel-logo.jpg</url>
@@ -14,6 +14,25 @@
       <width>144</width>
       <height>76</height>
     </image>
+    <item>
+      <title>Fifth Circuit, in an unpublished decision, affirms Darryl T. Jones's felon-in-possession conviction and rejects his as-applied Second Amendment challenge in United States v. Jones, No. 26-30150</title>
+      <link>https://youtube.com/johncrumpnews</link>
+      <description><![CDATA[<p class="feed-image"><img src="https://crumpyss.github.io/2a-briefings/images/ca5-john-minor-wisdom-courthouse.jpg" alt="John Minor Wisdom U.S. Court of Appeals Building, New Orleans — home of the Fifth Circuit" width="1200" height="630"></p>
+<p>The U.S. Court of Appeals for the Fifth Circuit on Dec 2, 2026, affirmed Darryl T. Jones's conviction for possession of a firearm by a convicted felon, in violation of 18 U.S.C. § 922(g)(1), in <em>United States v. Jones</em>, No. 26-30150. The decision is a per curiam opinion by Judges Clement, Haynes, and Willett. It is unpublished. A footnote on page 1 states: "This opinion is not designated for publication. See 5th Cir. R. 47.5." The appeal was from the U.S. District Court for the Middle District of Louisiana, USDC No. 3:24-CR-16-1 (opinion p. 1).</p>
+<p><strong>The issue and the holding.</strong> Jones raised a preserved as-applied Second Amendment challenge, arguing that § 922(g)(1) is unconstitutional as applied to him because his disqualifying conviction was for aggravated criminal damage to property under Louisiana law. The court disagreed and affirmed (p. 1). The court reviewed the challenge de novo and applied the <em>Bruen</em> framework (p. 2).</p>
+<p>What the as-applied holding rested on. The court said Jones's challenge failed because "[t]he circumstances underlying Jones's predicate felony, a shooting that struck a van and occupied home, are probative of dangerousness" (p. 2). After discussing the going-armed laws and <em>Rahimi</em>, the court wrote that the Constitution "permits disarming individuals who pose a clear threat of violence to others or whose predicate felony convictions involve violence" (p. 2). It concluded: "Accordingly, the facts underlying Jones's predicate felony bring his disarmament within this nation's historical tradition of disarming individuals who pose a clear threat of violence to others" (p. 3).</p>
+<p>The opinion notes that Jones entered an <em>Alford</em> plea to the predicate felony, "thereby pleading guilty while maintaining his factual innocence" (pp. 2-3). The government submitted evidence identifying Jones as the shooter in response to his motion to dismiss, and Jones submitted competing witness statements. "In denying the motion, the district court relied on the circumstances of the shooting in finding Jones's predicate offense sufficiently analogous to the historical offenses punished by the going-armed laws. We read that ruling as implicitly crediting the Government's account of Jones's conduct." The Fifth Circuit said it may consider facts underlying a qualifying predicate conviction "when properly established in the district court" (p. 3).</p>
+<p><strong>What this is not.</strong> The opinion is unpublished and "not designated for publication" under 5th Cir. R. 47.5, so it is non-precedential in the Fifth Circuit. It affirms this conviction on an as-applied record. It is not a facial ruling on § 922(g)(1), and it does not announce a new published circuit rule.</p>
+<p>Not verified: I have not read the Middle District of Louisiana record, the predicate-offense statute, or the plea paperwork, except as described in this opinion. I have not seen a petition for rehearing or certiorari.</p>
+<p>Sources: <a href="https://www.ca5.uscourts.gov/opinions/unpub/26/26-30150.0.pdf">United States v. Jones, No. 26-30150 (5th Cir. Dec 2, 2026) (unpublished per curiam) (court PDF)</a></p>
+<p>Get alerts on iPhone: <a href="https://apps.apple.com/us/app/crump-alerts/id6761013812">Crump Alerts app</a></p>]]></description>
+      <pubDate>Fri, 04 Dec 2026 14:50:02 -0500</pubDate>
+      <guid isPermaLink="false">tag:crumpyss.github.io,2026:20261204T145002-fifth-circuit-in-an-unpublished-decision-affirms-darryl-t-jo</guid>
+      <category>alert</category>
+      <media:content url="https://crumpyss.github.io/2a-briefings/images/ca5-john-minor-wisdom-courthouse.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+      <media:thumbnail url="https://crumpyss.github.io/2a-briefings/images/ca5-john-minor-wisdom-courthouse.jpg" width="1200" height="630"/>
+      <enclosure url="https://crumpyss.github.io/2a-briefings/images/ca5-john-minor-wisdom-courthouse.jpg" type="image/jpeg" length="202738"/>
+    </item>
     <item>
       <title>ATF proposes a rule to clarify that a federal firearms license can remain valid, and may be renewed, when a continuing legal entity changes control; comments are due March 1, 2027</title>
       <link>https://youtube.com/johncrumpnews</link>
@@ -2916,42 +2935,6 @@ Gun Owners of America said Nov 7, 2026 that it challenged a gun-free zone at the
 <li><a href="https://www.ca5.uscourts.gov/opinions/pub/25/25-10754-CV0.pdf">Knife Rights v. Blanche, No. 25-10754</a></li>]]></description>
       <pubDate>Mon, 26 Oct 2026 08:23:03 -0400</pubDate>
       <guid isPermaLink="false">tag:crumpyss.github.io,2026:20261026T082303-2a-daily-digest-oct-26-2026</guid>
-      <category>digest</category>
-      <media:content url="https://crumpyss.github.io/2a-briefings/images/courtroom-gavel.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-      <media:thumbnail url="https://crumpyss.github.io/2a-briefings/images/courtroom-gavel.jpg" width="1200" height="630"/>
-      <enclosure url="https://crumpyss.github.io/2a-briefings/images/courtroom-gavel.jpg" type="image/jpeg" length="61502"/>
-    </item>
-    <item>
-      <title>2A Daily Digest – Oct 25, 2026</title>
-      <link>https://youtube.com/johncrumpnews</link>
-      <description><![CDATA[<p class="feed-image"><img src="https://crumpyss.github.io/2a-briefings/images/courtroom-gavel.jpg" alt="Judge's gavel on a courtroom bench" width="1200" height="630"></p>
-<p><strong>Status: no material change.</strong> This covers about 8:15 AM ET Saturday through about 8:10 AM ET Sunday. No new Supreme Court action, federal appellate ruling, federal bill movement, ATF/DOJ rule or major-state legislative action was found.</p>
-
-<p><strong>What was checked:</strong> the Supreme Court's newest order is still the Oct. 21 miscellaneous order, with no Second Amendment action (<a href="https://www.supremecourt.gov/orders/ordersofthecourt/26">orders page</a>). The Federal Register public inspection list has no ATF or firearms items (<a href="https://www.federalregister.gov/public-inspection/current">public inspection</a>). Overnight posts from gun-rights and industry groups were campaign or commentary content (an NRA clip of President Trump citing NRA ratings in Georgia, NRA commentary on a pending Supreme Court case, an NSSF compliance webinar promo), not new legal or policy actions. The Massachusetts Question 9 ad by Rep. Jake Auchincloss remains campaign commentary; the ballot vote is Nov. 3.</p>
-
-<p><strong>Live deadlines and watch items (background):</strong></p>
-<ul>
-<li><strong>Oct. 28, <em>Anderson v. Raoul</em></strong> (7th Cir., Nos. 25-2642 and 25-2663): oral argument on Illinois's suppressor ban (<a href="https://gunreleases.com/nfa-updates/lawsuits/">tracker</a>).</li>
-<li><strong><em>Heeter v. James</em></strong> (W.D.N.Y., New York body armor ban struck Oct. 21): the 14-day stay runs to about Nov. 4; watch for a New York appeal and stay request.</li>
-<li><strong><em>Knife Rights v. Blanche</em></strong> (5th Cir. No. 25-10754): watch for a DOJ rehearing petition or statement (<a href="https://www.ca5.uscourts.gov/opinions/pub/25/25-10754-CV0.pdf">opinion</a>).</li>
-<li><strong><em>Viramontes</em> / <em>Grant</em></strong> (Nos. 25-238, 25-566): petitioners' reply briefs next; argument Dec. 2 (<a href="https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/25-238.html">docket</a>).</li>
-<li><strong><em>Novotny v. Moore</em></strong> (No. 25-1324): awaiting redistribution after three reschedules (<a href="https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/25-1324.html">docket</a>).</li>
-<li><strong>Virginia "assault weapon" ban (VCDL/GOA):</strong> ruling pending on expanding the preliminary injunction.</li>
-<li><strong><em>Texas v. ATF</em></strong> (dealer rule): DOJ's Fifth Circuit appeal noticed Oct. 9; no briefing schedule reported.</li>
-<li><strong>NFA cases:</strong> <em>Brown v. ATF</em> (E.D. Mo.) status conference Dec. 3; <em>Roberts v. ATF</em> (E.D. Ky.) summary-judgment hearing Dec. 11 (<a href="https://gunreleases.com/nfa-updates/lawsuits/">tracker</a>).</li>
-<li><strong>U.S. v. Montgomery County</strong> (Md.): no ruling yet after the Oct. 1 hearing. <strong>Bathras</strong> (Maryland Glock-ban injunction denial): watch for a notice of appeal.</li>
-</ul>
-
-<p><strong>Sources</strong></p>
-<ul>
-<li><a href="https://www.supremecourt.gov/orders/ordersofthecourt/26">SCOTUS orders of the Court, OT2026</a></li>
-<li><a href="https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/25-1324.html">Novotny v. Moore, No. 25-1324</a></li>
-<li><a href="https://www.federalregister.gov/public-inspection/current">Federal Register public inspection</a></li>
-<li><a href="https://x.com/NRA/status/2114161941438403018">NRA post, Oct. 24 (campaign remarks)</a></li>
-<li><a href="https://gunreleases.com/nfa-updates/lawsuits/">NFA lawsuits case tracker (Brown, Roberts, Anderson dates)</a></li>
-<li><a href="https://www.ca5.uscourts.gov/opinions/pub/25/25-10754-CV0.pdf">Knife Rights v. Blanche, No. 25-10754</a></li>]]></description>
-      <pubDate>Sun, 25 Oct 2026 08:11:07 -0400</pubDate>
-      <guid isPermaLink="false">tag:crumpyss.github.io,2026:20261025T081107-2a-daily-digest-oct-25-2026</guid>
       <category>digest</category>
       <media:content url="https://crumpyss.github.io/2a-briefings/images/courtroom-gavel.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
       <media:thumbnail url="https://crumpyss.github.io/2a-briefings/images/courtroom-gavel.jpg" width="1200" height="630"/>
