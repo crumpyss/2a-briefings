@@ -5,7 +5,7 @@
     <link>https://youtube.com/johncrumpnews</link>
     <description>Factual Second Amendment news briefings: court cases, legislation, ATF/DOJ rulemaking. Material alerts as they break plus the daily digest, with sources.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 10:07:41 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 14:14:02 -0500</lastBuildDate>
     <atom:link href="https://crumpyss.github.io/2a-briefings/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://crumpyss.github.io/2a-briefings/images/channel-logo.jpg</url>
@@ -14,6 +14,21 @@
       <width>144</width>
       <height>76</height>
     </image>
+    <item>
+      <title>Ninth Circuit upholds California's suppressor ban, rules suppressors are not "arms" under the Second Amendment (Sanchez v. Bonta)</title>
+      <link>https://cdn.ca9.uscourts.gov/datastore/opinions/2026/12/11/24-5566.pdf</link>
+      <description><![CDATA[<p class="feed-image"><img src="https://crumpyss.github.io/2a-briefings/images/ca9-james-r-browning-courthouse.jpg" alt="James R. Browning U.S. Court of Appeals Building, San Francisco — home of the Ninth Circuit" width="1200" height="630"></p>
+<p>A three-judge panel of the U.S. Court of Appeals for the Ninth Circuit on Dec. 11, 2026, affirmed the dismissal of Gary Sanchez's facial Second Amendment challenge to California's criminal ban on suppressors, Cal. Penal Code &sect; 33410. The case is <em>Sanchez v. Bonta</em>, No. 24-5566, a published opinion by Judge Jay S. Bybee, joined by Judges Kenneth K. Lee and Ana de Alba.</p>
+<p>Sanchez had applied for federal approval to make and own a 3D-printed suppressor, and ATF denied the application because of the California ban. The panel held at step one of <em>Bruen</em> that suppressors are not "arms" under the plain text of the Second Amendment, relying on the en banc <em>Duncan v. Bonta</em> magazine ruling and <em>United States v. DeBorba</em>. It did not reach the historical-tradition step. It also held there is no ancillary right to own a suppressor that the ban meaningfully constrains.</p>
+<p>The opinion acknowledges that the Fifth Circuit held in <em>United States v. Comeaux</em>, 179 F.4th 297 (5th Cir. 2026), that suppressors are arms, and says the Fifth Circuit split with the Tenth Circuit's 2018 <em>Cox</em> ruling. Judge Lee concurred, writing that <em>Duncan</em> controls but was wrongly decided and that "by artificially separating individual parts of firearms, Duncan led to the disassembly of Second Amendment rights in the largest circuit in the country."</p>
+<p>The ruling applies to this case and binds courts in the Ninth Circuit. Sanchez can seek rehearing en banc or Supreme Court review; no such filing has been reported yet.</p>]]></description>
+      <pubDate>Fri, 11 Dec 2026 14:14:01 -0500</pubDate>
+      <guid isPermaLink="false">tag:crumpyss.github.io,2026:20261211T141401-ninth-circuit-upholds-california-s-suppressor-ban-rules-supp</guid>
+      <category>alert</category>
+      <media:content url="https://crumpyss.github.io/2a-briefings/images/ca9-james-r-browning-courthouse.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+      <media:thumbnail url="https://crumpyss.github.io/2a-briefings/images/ca9-james-r-browning-courthouse.jpg" width="1200" height="630"/>
+      <enclosure url="https://crumpyss.github.io/2a-briefings/images/ca9-james-r-browning-courthouse.jpg" type="image/jpeg" length="133963"/>
+    </item>
     <item>
       <title>Rare Breed Triggers and Lawrence DeMonico sue two individuals in federal court in Texas, alleging defamation over statements they say were made to DOJ and/or ATF</title>
       <link>https://www.courtlistener.com/docket/75460024/rare-breed-triggers-inc-v-de-amorim-zipperer-habowsky/</link>
@@ -2817,22 +2832,6 @@ Gun Owners of America said Nov 7, 2026 that it challenged a gun-free zone at the
       <pubDate>Wed, 04 Nov 2026 08:03:55 -0500</pubDate>
       <guid isPermaLink="false">tag:crumpyss.github.io,2026:20261104T080355-2a-daily-digest-nov-04-2026</guid>
       <category>digest</category>
-      <media:content url="https://crumpyss.github.io/2a-briefings/images/courtroom-gavel.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-      <media:thumbnail url="https://crumpyss.github.io/2a-briefings/images/courtroom-gavel.jpg" width="1200" height="630"/>
-      <enclosure url="https://crumpyss.github.io/2a-briefings/images/courtroom-gavel.jpg" type="image/jpeg" length="61502"/>
-    </item>
-    <item>
-      <title>Virginia judge extends SB 749 'assault firearm'/magazine injunction to the Commonwealth and its agencies (Crump v. Katz)</title>
-      <link>https://www.ammoland.com/2026/11/virginia-ar15-magazine-ban-injunction-expanded/</link>
-      <description><![CDATA[<p class="feed-image"><img src="https://crumpyss.github.io/2a-briefings/images/courtroom-gavel.jpg" alt="Judge's gavel on a courtroom bench" width="1200" height="630"></p>
-<p><strong>Virginia judge extends preliminary injunction against SB 749 "assault firearm"/magazine restrictions to the Commonwealth and its agencies (Crump v. Katz)</strong></p>
-<p><strong>What's new:</strong> On Nov. 2, 2026, Lancaster County Circuit Court Judge John S. Martin entered an order in <em>Crump v. Katz</em>, No. CL26000201-00, partially granting plaintiffs' second motion to enlarge the preliminary injunction. Per the order as quoted by AmmoLand: "the Commonwealth of Virginia, its agencies and employees are hereby preliminarily enjoined subject to the same terms and duration outlined in the Preliminary Injunction entered June 30, 2026 and Order entered September 10, 2026." The motion was denied in all other respects. The Commonwealth (AAGs Calvin C. Brown and Pebbles I. Burgess) objected to the extension. The order followed an Oct. 20 hearing.</p>
-<p><strong>Why it matters:</strong> The June 30 preliminary injunction, which runs through Dec. 31, 2026 or further court action, originally bound VSP Superintendent Jeffrey Katz. Extending it to the Commonwealth, its agencies and employees keeps enforcement from shifting to other state authorities. This is still preliminary relief, not a final ruling; the order does not expressly name local sheriffs, police departments or Commonwealth's Attorneys. The challenge is brought under Va. Const. Art. I, § 13 by John Crump, GOA, GOF, VCDL and VCDF.</p>
-<p><strong>Verification:</strong> Reported by AmmoLand quoting the order. The order itself has not been independently obtained.</p>
-<p><strong>Sources:</strong> <a href="https://www.ammoland.com/2026/11/virginia-ar15-magazine-ban-injunction-expanded/">AmmoLand, Nov. 3, 2026</a> · <a href="https://law.lis.virginia.gov/constitution/article1/section13/">Va. Const. Art. I, § 13</a></p>]]></description>
-      <pubDate>Tue, 03 Nov 2026 14:11:44 -0500</pubDate>
-      <guid isPermaLink="false">tag:crumpyss.github.io,2026:20261103T141144-virginia-judge-extends-sb-749-assault-firearm-magazine-injun</guid>
-      <category>alert</category>
       <media:content url="https://crumpyss.github.io/2a-briefings/images/courtroom-gavel.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
       <media:thumbnail url="https://crumpyss.github.io/2a-briefings/images/courtroom-gavel.jpg" width="1200" height="630"/>
       <enclosure url="https://crumpyss.github.io/2a-briefings/images/courtroom-gavel.jpg" type="image/jpeg" length="61502"/>
