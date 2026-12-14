@@ -5,7 +5,7 @@
     <link>https://youtube.com/johncrumpnews</link>
     <description>Factual Second Amendment news briefings: court cases, legislation, ATF/DOJ rulemaking. Material alerts as they break plus the daily digest, with sources.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 09:43:21 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 13:29:23 -0500</lastBuildDate>
     <atom:link href="https://crumpyss.github.io/2a-briefings/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://crumpyss.github.io/2a-briefings/images/channel-logo.jpg</url>
@@ -14,6 +14,34 @@
       <width>144</width>
       <height>76</height>
     </image>
+    <item>
+      <title>Tennessee appeals court affirms that "going armed" statute violates state constitution, reverses ruling against parks gun ban, and holds the ruling cannot bind nonparties (Hughes v. Lee)</title>
+      <link>https://pch.tncourts.gov/CaseDetails.aspx?id=92517&amp;Party=True</link>
+      <description><![CDATA[<p class="feed-image"><img src="https://crumpyss.github.io/2a-briefings/images/courtroom-gavel.jpg" alt="Judge's gavel on a courtroom bench" width="1200" height="630"></p>
+On Monday, Dec. 14, 2026, the Tennessee Court of Appeals at Jackson issued its opinion in Stephen L. Hughes, et al. v. Bill Lee, et al., No. W2025-01327-COA-R3-CV. Judge Andy D. Bennett wrote the opinion, joined by Judges Carma Dennis McGee and Valerie L. Smith. The judgment of the Chancery Court is affirmed in part and reversed in part.
+
+The case was brought by three gun owners, Stephen L. Hughes, Duncan O'Mara and Elaine Kehel, and two gun-rights organizations, Gun Owners of America, Inc., and Gun Owners Foundation. They challenged two statutes as facially violating Article I, Section 26 of the Tennessee Constitution: Tenn. Code Ann. 39-17-1307(a) (the "Going Armed Statute") and Tenn. Code Ann. 39-17-1311(a) (the "Parks Statute"). A three-judge chancery panel had declared both statutes unconstitutional. Although the plaintiffs sued only under the Tennessee Constitution, the court said it would apply federal case law and its associated tests for constitutional challenges to firearm laws.
+
+Going Armed Statute: The court agreed that the chancery panel had subject matter jurisdiction. It also agreed that Tenn. Code Ann. 39-17-1307(a) violates Article I, Section 26 of the Tennessee Constitution. The court said the effect of earlier interpretations of 39-17-1307(a)(1) is to extend its reach beyond actively menacing or terrorizing others, so that it prohibits going armed for either offense or defense and "in effect is a blanket prohibition on going armed, with subsequent statutory exceptions." It found the state had not shown a historical tradition of such a regulation and held the statute unconstitutional under the Bruen test.
+
+Parks Statute: The court disagreed with the panel and reversed. It said the plaintiffs failed their burden of production and the trial court should have denied them summary judgment, reversing that grant. It held that the trial court should have granted summary judgment to the defendants on the Parks Statute, and that Tenn. Code Ann. 39-17-1311(a) is constitutional. The court noted that the plaintiffs' arguments addressed only parks, so any issues about the other places listed in the statute are waived.
+
+Relief: The court found that the judgment does not affect nonparties. It held that "Declaratory relief cannot extend to a nonparty," that "While a decision may influence a nonparty's actions, it can have no legal effect," and that the panel "traveled beyond its authority in suggesting that the decision in this case could have any binding effect on nonparties."
+
+Costs of the appeal are assessed evenly against the appellants and the appellees.
+
+Sources:
+1. Opinion, Stephen L. Hughes, et al. v. Bill Lee, et al., No. W2025-01327-COA-R3-CV (Tenn. Ct. App. Dec. 14, 2026), opinion by Judge Andy D. Bennett, filed 12/14/2026 (pp. 1, 2, 4, 7, 10, 11, 18, 20, 21).
+2. Tennessee Appellate Courts docket, Hughes v. Lee, W2025-01327-COA-R3-CV: https://pch.tncourts.gov/CaseDetails.aspx?id=92517&Party=True
+
+Not verified: the opinion text was supplied to Crump Alerts and was not compared to the official PDF, which the court's docket lists but which could not be downloaded. The docket shows no appeal to the Tennessee Supreme Court as of Dec. 14.]]></description>
+      <pubDate>Mon, 14 Dec 2026 13:29:23 -0500</pubDate>
+      <guid isPermaLink="false">tag:crumpyss.github.io,2026:20261214T132923-tennessee-appeals-court-affirms-that-going-armed-statute-vio</guid>
+      <category>alert</category>
+      <media:content url="https://crumpyss.github.io/2a-briefings/images/courtroom-gavel.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+      <media:thumbnail url="https://crumpyss.github.io/2a-briefings/images/courtroom-gavel.jpg" width="1200" height="630"/>
+      <enclosure url="https://crumpyss.github.io/2a-briefings/images/courtroom-gavel.jpg" type="image/jpeg" length="61502"/>
+    </item>
     <item>
       <title>Crump Alert #277 (red): Supreme Court denies review in Coleman and Balogh Second Amendment cases, plus two silencer cases and ten felon-in-possession petitions</title>
       <link>https://www.supremecourt.gov/orders/courtorders/121426zor_h3cj.pdf</link>
@@ -2804,22 +2832,6 @@ Gun Owners of America said Nov 7, 2026 that it challenged a gun-free zone at the
       <pubDate>Fri, 06 Nov 2026 08:11:08 -0500</pubDate>
       <guid isPermaLink="false">tag:crumpyss.github.io,2026:20261106T081108-2a-daily-digest-nov-06-2026</guid>
       <category>digest</category>
-      <media:content url="https://crumpyss.github.io/2a-briefings/images/scotus-supreme-court-building.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-      <media:thumbnail url="https://crumpyss.github.io/2a-briefings/images/scotus-supreme-court-building.jpg" width="1200" height="630"/>
-      <enclosure url="https://crumpyss.github.io/2a-briefings/images/scotus-supreme-court-building.jpg" type="image/jpeg" length="200938"/>
-    </item>
-    <item>
-      <title>Cook County files Suggestion of Mootness in Viramontes SCOTUS AR-15 case (25-238)</title>
-      <link>https://www.supremecourt.gov/DocketPDF/25/25-238/431997/20261105164932316_25-238%20Suggestion%20of%20Mootness.pdf</link>
-      <description><![CDATA[<p class="feed-image"><img src="https://crumpyss.github.io/2a-briefings/images/scotus-supreme-court-building.jpg" alt="U.S. Supreme Court building, Washington, D.C." width="1200" height="630"></p>
-<p><strong>Verified (SCOTUS docket):</strong> On Nov. 5, 2026, Cook County respondents filed a <em>Suggestion of Mootness</em> in <em>Viramontes v. Cook County</em>, No. 25-238 (consolidated with <em>Grant v. Higgins</em>, No. 25-566), the Supreme Court AR-15 / semiautomatic-rifle ban merits case set for argument Dec. 2, 2026.</p>
-<p>The filing responds to petitioner Cutberto Viramontes’s Oct. 29 Rule 46.2 motion to dismiss himself from the case (already known). Cook County argues that if Viramontes is allowed to withdraw, no remaining petitioner has Article III standing on the question presented (“AR-15 platform and similar semiautomatic rifles”), and the Court should dismiss the case as moot or as improvidently granted.</p>
-<p>Cook County’s main points: (1) Viramontes was the individual with a concrete stake in owning an AR-15-style rifle in Cook County; (2) co-petitioner Christopher Khaya seeks an IMI Galil (AK-based), which petitioners previously said is not an AR-15-style rifle, and may not fit the QP or show self-defense standing; (3) FPC and SAF identified only Viramontes and Khaya as Cook County members for associational standing. A footnote acknowledges Grant’s consolidation means the Court could still decide the QP via that case.</p>
-<p><strong>Why it matters:</strong> This is a formal respondent attack on standing/vehicle in the lead AR-15 merits case weeks before argument. It is a party filing, not a Court order—no dismissal, DIG, or calendar change yet. Watch for petitioners’ response and any Court action on the Rule 46.2 motion or the Suggestion.</p>
-<p>Sources: <a href="https://www.supremecourt.gov/docket/docketfiles/html/public/25-238.html">SCOTUS docket 25-238</a>; <a href="https://www.supremecourt.gov/DocketPDF/25/25-238/431997/20261105164932316_25-238%20Suggestion%20of%20Mootness.pdf">Suggestion of Mootness PDF</a>; <a href="https://www.scotusblog.com/cases/viramontes-v-cook-county/">SCOTUSblog case page</a>.</p>]]></description>
-      <pubDate>Thu, 05 Nov 2026 18:56:05 -0500</pubDate>
-      <guid isPermaLink="false">tag:crumpyss.github.io,2026:20261105T185605-cook-county-files-suggestion-of-mootness-in-viramontes-scotu</guid>
-      <category>alert</category>
       <media:content url="https://crumpyss.github.io/2a-briefings/images/scotus-supreme-court-building.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
       <media:thumbnail url="https://crumpyss.github.io/2a-briefings/images/scotus-supreme-court-building.jpg" width="1200" height="630"/>
       <enclosure url="https://crumpyss.github.io/2a-briefings/images/scotus-supreme-court-building.jpg" type="image/jpeg" length="200938"/>
