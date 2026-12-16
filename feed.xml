@@ -5,7 +5,7 @@
     <link>https://youtube.com/johncrumpnews</link>
     <description>Factual Second Amendment news briefings: court cases, legislation, ATF/DOJ rulemaking. Material alerts as they break plus the daily digest, with sources.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 08:02:06 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 11:24:01 -0500</lastBuildDate>
     <atom:link href="https://crumpyss.github.io/2a-briefings/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://crumpyss.github.io/2a-briefings/images/channel-logo.jpg</url>
@@ -14,6 +14,22 @@
       <width>144</width>
       <height>76</height>
     </image>
+    <item>
+      <title>Supreme Court grants review of New Jersey magazine limits in Davenport v. Association of New Jersey Rifle and Pistol Clubs, limited to the magazine question</title>
+      <link>https://www.supremecourt.gov/orders/courtorders/121626zr_8n59.pdf</link>
+      <description><![CDATA[<p class="feed-image"><img src="https://crumpyss.github.io/2a-briefings/images/scotus-supreme-court-building.jpg" alt="U.S. Supreme Court building, Washington, D.C." width="1200" height="630"></p>
+<p>On Wednesday, Dec. 16, 2026, the U.S. Supreme Court granted certiorari in <em>Davenport v. Association of New Jersey Rifle and Pistol Clubs</em>, No. 26-452. The <a href="https://www.supremecourt.gov/orders/courtorders/121626zr_8n59.pdf">order</a> says the petition "is granted limited to Question 2 presented by the petition."</p>
+<p>Question 2 on the petition's <a href="https://www.supremecourt.gov/DocketPDF/26/26-452/428165/20261001113457240_26-__PetitionForWritOfCertiorari.pdf">Questions Presented</a> page is: "Whether the Second and Fourteenth Amendments prohibit restrictions on large capacity magazines." Question 1, which the limited grant does not take up, is: "Whether the Second and Fourteenth Amendments prohibit restrictions on semi-automatic assault rifles."</p>
+<p>New Jersey Attorney General Jennifer Davenport filed the petition after the en banc Third Circuit, by a 10-5 vote, held that New Jersey's restrictions on large-capacity magazines and on assault weapons, including semi-automatic assault rifles, violate the Second and Fourteenth Amendments. The petition says the Third Circuit stayed its mandate pending the petition, so those restrictions remain in effect. New Jersey had asked the Court to hold the petition pending its decisions in the AR-15 cases argued Dec. 2, <em>Viramontes v. Cook County</em> (now <em>Khaya v. Cook County</em>), No. 25-238, and <em>Grant v. Higgins</em>, No. 25-566. The Court granted review of the magazine question instead.</p>
+<p>A grant of certiorari is not a ruling on the merits. The order list notes no dissent from the grant.</p>
+<p>Sources: <a href="https://www.supremecourt.gov/orders/courtorders/121626zr_8n59.pdf">Dec. 16, 2026 order</a> | <a href="https://www.supremecourt.gov/docket/docketfiles/html/public/26-452.html">Docket 26-452</a> | <a href="https://www.supremecourt.gov/DocketPDF/26/26-452/428165/20261001113457240_26-__PetitionForWritOfCertiorari.pdf">Petition for certiorari</a></p>]]></description>
+      <pubDate>Wed, 16 Dec 2026 11:24:01 -0500</pubDate>
+      <guid isPermaLink="false">tag:crumpyss.github.io,2026:20261216T112401-supreme-court-grants-review-of-new-jersey-magazine-limits-in</guid>
+      <category>alert</category>
+      <media:content url="https://crumpyss.github.io/2a-briefings/images/scotus-supreme-court-building.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+      <media:thumbnail url="https://crumpyss.github.io/2a-briefings/images/scotus-supreme-court-building.jpg" width="1200" height="630"/>
+      <enclosure url="https://crumpyss.github.io/2a-briefings/images/scotus-supreme-court-building.jpg" type="image/jpeg" length="200938"/>
+    </item>
     <item>
       <title>2A Daily Digest – Dec 16, 2026</title>
       <link>https://youtube.com/johncrumpnews</link>
@@ -2793,18 +2809,6 @@ Source: Ohio General Assembly, S.B. 214 (136th GA): https://www.legislature.ohio
       <pubDate>Sun, 08 Nov 2026 08:04:50 -0500</pubDate>
       <guid isPermaLink="false">tag:crumpyss.github.io,2026:20261108T080450-2a-daily-digest-nov-08-2026</guid>
       <category>digest</category>
-      <media:content url="https://crumpyss.github.io/2a-briefings/images/courtroom-gavel.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-      <media:thumbnail url="https://crumpyss.github.io/2a-briefings/images/courtroom-gavel.jpg" width="1200" height="630"/>
-      <enclosure url="https://crumpyss.github.io/2a-briefings/images/courtroom-gavel.jpg" type="image/jpeg" length="61502"/>
-    </item>
-    <item>
-      <title>GOA: North Florida Fair drops gun-free zone, lawful carry allowed</title>
-      <link>https://x.com/GunOwners/status/2119159887947247765</link>
-      <description><![CDATA[<p class="feed-image"><img src="https://crumpyss.github.io/2a-briefings/images/courtroom-gavel.jpg" alt="Judge's gavel on a courtroom bench" width="1200" height="630"></p>
-Gun Owners of America said Nov 7, 2026 that it challenged a gun-free zone at the North Florida Fair (Tallahassee) and the fair backed down, so lawful carry is allowed. GOA says a sheriff's deputy confirmed lawful carry was permitted. Florida gun advocate Luis Valdes argues most Florida fairgrounds sit on public property, where state preemption law (Fla. Stat. 790.33) bars local gun bans. This is GOA's account; no statement from the fair or sheriff's office has been seen yet. Sources: https://x.com/GunOwners/status/2119159887947247765 and https://x.com/RealFLGunLobby/status/2118886396056502528]]></description>
-      <pubDate>Sat, 07 Nov 2026 15:22:25 -0500</pubDate>
-      <guid isPermaLink="false">tag:crumpyss.github.io,2026:20261107T152225-goa-north-florida-fair-drops-gun-free-zone-lawful-carry-allo</guid>
-      <category>alert</category>
       <media:content url="https://crumpyss.github.io/2a-briefings/images/courtroom-gavel.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
       <media:thumbnail url="https://crumpyss.github.io/2a-briefings/images/courtroom-gavel.jpg" width="1200" height="630"/>
       <enclosure url="https://crumpyss.github.io/2a-briefings/images/courtroom-gavel.jpg" type="image/jpeg" length="61502"/>
