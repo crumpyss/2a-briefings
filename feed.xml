@@ -5,7 +5,7 @@
     <link>https://youtube.com/johncrumpnews</link>
     <description>Factual Second Amendment news briefings: court cases, legislation, ATF/DOJ rulemaking. Material alerts as they break plus the daily digest, with sources.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 19:51:24 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 21:21:50 -0500</lastBuildDate>
     <atom:link href="https://crumpyss.github.io/2a-briefings/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://crumpyss.github.io/2a-briefings/images/channel-logo.jpg</url>
@@ -14,6 +14,19 @@
       <width>144</width>
       <height>76</height>
     </image>
+    <item>
+      <title>Ohio Senate votes 22-9 to override Gov. DeWine's veto of SB 278, the Freedom to Carry Act; House vote still needed</title>
+      <link>https://youtube.com/johncrumpnews</link>
+      <description><![CDATA[<p class="feed-image"><img src="https://crumpyss.github.io/2a-briefings/images/us-capitol-west-front.jpg" alt="U.S. Capitol, west front" width="1200" height="630"></p>
+<p>The Ohio Senate voted 22-9 on Wednesday night, Dec. 16, 2026, to override Gov. Mike DeWine's veto of Senate Bill 278, the Freedom to Carry Act. WSYX reported the vote came around 7:02 p.m. and cleared the three-fifths threshold of 20 votes required in the Senate. The override is not complete. The Ohio House must also override the veto, with at least 60 of 99 votes, before the 136th General Assembly expires on Dec. 31. SB 278 is not law.</p>
+<p>SB 278 would lower the minimum age for permitless concealed carry in Ohio from 21 to 18, repeal restrictions on having a loaded firearm accessible inside a motor vehicle, and allow individuals to sue municipalities for punitive damages over local gun ordinances that conflict with state law. DeWine vetoed the bill on Friday, Dec. 11. As of this check, the <a href="https://www.ohiosenate.gov/legislation/136/sb278/status">Ohio Senate status page</a> for SB 278 still listed its latest action as a Senate veto receipt on Dec. 15, 2026, and the votes page did not yet list a Dec. 16 override vote.</p>]]></description>
+      <pubDate>Wed, 16 Dec 2026 21:21:50 -0500</pubDate>
+      <guid isPermaLink="false">tag:crumpyss.github.io,2026:20261216T212150-ohio-senate-votes-22-9-to-override-gov-dewine-s-veto-of-sb-2</guid>
+      <category>alert</category>
+      <media:content url="https://crumpyss.github.io/2a-briefings/images/us-capitol-west-front.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+      <media:thumbnail url="https://crumpyss.github.io/2a-briefings/images/us-capitol-west-front.jpg" width="1200" height="630"/>
+      <enclosure url="https://crumpyss.github.io/2a-briefings/images/us-capitol-west-front.jpg" type="image/jpeg" length="157809"/>
+    </item>
     <item>
       <title>Justice Department opens investigations of Passaic and Paterson police over alleged unconstitutional firearm permit delays</title>
       <link>https://youtube.com/johncrumpnews</link>
@@ -2767,26 +2780,6 @@ Source: Ohio General Assembly, S.B. 214 (136th GA): https://www.legislature.ohio
       <media:content url="https://crumpyss.github.io/2a-briefings/images/md-state-house.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
       <media:thumbnail url="https://crumpyss.github.io/2a-briefings/images/md-state-house.jpg" width="1200" height="630"/>
       <enclosure url="https://crumpyss.github.io/2a-briefings/images/md-state-house.jpg" type="image/jpeg" length="171946"/>
-    </item>
-    <item>
-      <title>DOJ Civil Division Chief Brett Shumate Resigns; His Division Defended NFA Rules</title>
-      <link>https://x.com/AGToddBlanche/status/2119803162051613145</link>
-      <description><![CDATA[<p class="feed-image"><img src="https://crumpyss.github.io/2a-briefings/images/doj-seal.jpg" alt="Seal of the U.S. Department of Justice" width="1200" height="630"></p>
-<p><strong>What's new:</strong> On Monday, Nov. 9, 2026, Attorney General Todd Blanche announced on X that he accepted the resignation of Assistant Attorney General Brett A. Shumate, head of the Justice Department's Civil Division.</p>
-<p><strong>Documented NFA litigation record:</strong> Government briefs filed under Shumate's name as Assistant Attorney General for the Civil Division defended remaining National Firearms Act registration and approval requirements for short-barreled rifles and shotguns, suppressors, and "any other weapons" after Congress reduced certain making and transfer taxes to $0. Those filings include <em>Brown v. ATF</em> (E.D. Mo., memorandum dated Dec. 17, 2025) and <em>Roberts v. ATF</em> (E.D. Ky., Doc. 22, filed May 27, 2026). Those are DOJ official litigation positions, not proof of Shumate's personal views.</p>
-<p><strong>Status:</strong> The resignation is confirmed by Blanche's announcement. Neither that announcement nor verified reporting establishes that NFA litigation caused the resignation. The departure by itself changes no statute, regulation, or court order.</p>
-<p><strong>Sources:</strong></p>
-<ul>
-<li><a href="https://x.com/AGToddBlanche/status/2119803162051613145">AG Todd Blanche announcement accepting Shumate's resignation (Nov. 9, 2026)</a></li>
-<li><a href="https://storage.courtlistener.com/recap/gov.uscourts.moed.222254/gov.uscourts.moed.222254.33.0.pdf">Brown v. ATF DOJ memorandum (signature block: Brett A. Shumate, AAG Civil Division; Dec. 17, 2025)</a></li>
-<li><a href="https://www.courtlistener.com/docket/72334423/22/roberts-v-bureau-of-alcohol-tobacco-firearms-and-explosives/">Roberts v. ATF Doc. 22 memorandum (filed May 27, 2026; signature block: Brett A. Shumate)</a></li>
-<li><a href="https://www.justice.gov/civil/staff-profile/assistant-attorney-general">DOJ Civil Division staff profile: Brett A. Shumate</a></li>]]></description>
-      <pubDate>Mon, 09 Nov 2026 11:48:22 -0500</pubDate>
-      <guid isPermaLink="false">tag:crumpyss.github.io,2026:20261109T114822-doj-civil-division-chief-brett-shumate-resigns-his-division</guid>
-      <category>alert</category>
-      <media:content url="https://crumpyss.github.io/2a-briefings/images/doj-seal.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-      <media:thumbnail url="https://crumpyss.github.io/2a-briefings/images/doj-seal.jpg" width="1200" height="630"/>
-      <enclosure url="https://crumpyss.github.io/2a-briefings/images/doj-seal.jpg" type="image/jpeg" length="97941"/>
     </item>
   </channel>
 </rss>
