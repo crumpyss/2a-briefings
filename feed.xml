@@ -5,7 +5,7 @@
     <link>https://youtube.com/johncrumpnews</link>
     <description>Factual Second Amendment news briefings: court cases, legislation, ATF/DOJ rulemaking. Material alerts as they break plus the daily digest, with sources.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 08:33:50 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 22:50:16 -0500</lastBuildDate>
     <atom:link href="https://crumpyss.github.io/2a-briefings/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://crumpyss.github.io/2a-briefings/images/channel-logo.jpg</url>
@@ -14,6 +14,22 @@
       <width>144</width>
       <height>76</height>
     </image>
+    <item>
+      <title>Ohio Gov. DeWine signs HB 5 on weapons-disability penalties and relief, and SB 321 on firearm carry by certain special police officers</title>
+      <link>https://governor.ohio.gov/media/news-and-media/governor-dewine-signs-bills-into-law-issues-veto-12-28-2026</link>
+      <description><![CDATA[<p class="feed-image"><img src="https://crumpyss.github.io/2a-briefings/images/us-capitol-west-front.jpg" alt="U.S. Capitol, west front" width="1200" height="630"></p>
+<p>Ohio Gov. Mike DeWine signed House Bill 5 and Senate Bill 321 on Dec. 28, 2026, according to a <a href="https://governor.ohio.gov/media/news-and-media/governor-dewine-signs-bills-into-law-issues-veto-12-28-2026">governor's office release</a> dated that day.</p>
+<p>HB 5, the Repeat Offender Act, changes Ohio's weapons-disability law and the process for relief from disability. The <a href="https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb5/05_EN/pdf/">enrolled bill</a> keeps having weapons while under disability a third-degree felony by default. If the disability is based on a fourth- or fifth-degree felony conviction or charge, the offense is the same degree as that underlying offense. A person previously convicted of having weapons while under disability faces a third-degree felony and a presumption of a prison term. Two or more prior convictions of that offense make it a second-degree felony with a presumption of a prison term. If the disability is based on a first- or second-degree felony offense of violence, it is a second-degree felony with a presumption of a prison term.</p>
+<p>HB 5 also lets a person who is prohibited from obtaining a concealed handgun license, or from carrying a concealed handgun as a qualifying adult, under division (D)(1)(e), (f), or (h) of section 2923.125 of the Revised Code apply to a court of common pleas for relief from that prohibition. The bill changes a concealed-handgun-license cross-reference from relief under section 2923.13 to relief under section 2923.14. Amendments HB 5 makes to section 2923.11, as amended by SB 278, are contingent on SB 278 becoming law. SB 278 is not law: the Ohio House failed to override DeWine's veto, reported in <a href="https://crumpalerts.com/alerts/287">Crump Alert #287</a>.</p>
+<p>SB 321 provides that the directors of behavioral health and of developmental disabilities shall not prohibit certain special police officers, while on duty for an institution under those departments, from carrying or possessing a firearm when escorting a patient or resident outside the institution, operating metal detectors, or patrolling the grounds. The officer must meet department firearm certification, training, and policy requirements, and must use a firearm issued or approved by the department. The bill also includes financial-exploitation provisions named the Protect Our Parents Act. See the <a href="https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb321/05_EN/pdf/">SB 321 enrolled bill</a>.</p>
+<p>When checked the evening of Dec. 28, 2026, the Ohio Legislature bill records for <a href="https://www.legislature.ohio.gov/legislation/136/hb5">HB 5</a> and <a href="https://www.legislature.ohio.gov/legislation/136/sb321">SB 321</a> still showed the bills as sent to the governor, and the legislature API still listed governor_signed_date as null. The governor's office release is the source for the signing. The effective dates were not stated in the release.</p>]]></description>
+      <pubDate>Mon, 28 Dec 2026 22:50:15 -0500</pubDate>
+      <guid isPermaLink="false">tag:crumpyss.github.io,2026:20261228T225015-ohio-gov-dewine-signs-hb-5-on-weapons-disability-penalties-a</guid>
+      <category>alert</category>
+      <media:content url="https://crumpyss.github.io/2a-briefings/images/us-capitol-west-front.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+      <media:thumbnail url="https://crumpyss.github.io/2a-briefings/images/us-capitol-west-front.jpg" width="1200" height="630"/>
+      <enclosure url="https://crumpyss.github.io/2a-briefings/images/us-capitol-west-front.jpg" type="image/jpeg" length="157809"/>
+    </item>
     <item>
       <title>2A Daily Digest – Dec 28, 2026</title>
       <link>https://youtube.com/johncrumpnews</link>
@@ -2801,26 +2817,6 @@ Sources: Petition for Writ of Certiorari, Barnett v. Raoul (dated Dec. 4, 2026),
 <li><a href="https://www.courtlistener.com/opinion/614145/united-states-v-torres-rosario/">United States v. Torres-Rosario (1st Cir. 2011)</a></li></ul>]]></description>
       <pubDate>Fri, 13 Nov 2026 16:17:29 -0500</pubDate>
       <guid isPermaLink="false">tag:crumpyss.github.io,2026:20261113T161729-first-circuit-revives-new-hampshire-man-s-challenge-to-feder</guid>
-      <category>alert</category>
-      <media:content url="https://crumpyss.github.io/2a-briefings/images/courtroom-gavel.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-      <media:thumbnail url="https://crumpyss.github.io/2a-briefings/images/courtroom-gavel.jpg" width="1200" height="630"/>
-      <enclosure url="https://crumpyss.github.io/2a-briefings/images/courtroom-gavel.jpg" type="image/jpeg" length="61502"/>
-    </item>
-    <item>
-      <title>Florida AG Uthmeier: State Bump-Stock Ban Violates the Second Amendment, Office Will Not Defend Convictions</title>
-      <link>https://x.com/AGJamesUthmeier/status/2121328326648455187</link>
-      <description><![CDATA[<p class="feed-image"><img src="https://crumpyss.github.io/2a-briefings/images/courtroom-gavel.jpg" alt="Judge's gavel on a courtroom bench" width="1200" height="630"></p>
-<p>Florida Attorney General James Uthmeier released an opinion today, November 13, 2026, on whether the bump-fire stock prohibition in section 790.222, Florida Statutes, violates the Second Amendment. His answer: "After careful consideration, I have determined that it does."</p>
-<p>Section 790.222 was passed in 2018 by the Florida Legislature and signed by then-Governor Rick Scott as part of the Marjory Stoneman Douglas High School Public Safety Act. The law makes it a third-degree felony to import, transfer, distribute, sell, keep for sale, offer for sale, possess or give to another person a bump-fire stock. In a post on X, Uthmeier said people are being arrested and prosecuted under the law, and that "the overly broad law appears to restrict the use of trigger enhancements used by firearms owners for lawful purposes, subjecting them to five years in prison."</p>
-<p>The opinion applies the Supreme Court's Bruen test. It says semiautomatic firearms with bump stocks and similar modifications "are bearable arms covered by the Second Amendment's plain text," and that "No identifiable historical tradition justifies prohibiting their possession and use by law-abiding citizens for sporting, defensive, or other lawful purposes." Citing Garland v. Cargill, it notes that a rifle with a bump stock still fires only one round per function of the trigger and is not a machinegun.</p>
-<p>The conclusion is direct: "Section 790.222 therefore violates the Second Amendment and cannot be lawfully enforced by Executive Branch officials in Florida. This Office will not defend a conviction under section 790.222."</p>
-<p>What it means: an Attorney General opinion does not repeal the statute. Per the Florida Attorney General's own FAQ, "Opinions of the Attorney General, however, are not law. They are advisory only and are not binding in a court of law." Section 790.222 stays on the books until the Legislature changes it or a court strikes it down. The opinion is the state's chief legal officer saying the law is unconstitutional and that his office will not defend convictions under it.</p>
-<p><strong>Sources:</strong></p>
-<ul>
-<li><a href="https://x.com/AGJamesUthmeier/status/2121328326648455187">Attorney General James Uthmeier on X, with the full opinion (Nov 13, 2026)</a></li>
-<li><a href="https://www.myfloridalegal.com/attorney-general-opinions/frequently-asked-questions-about-attorney-general-opinions">Florida Attorney General, "Frequently Asked Questions About Attorney General Opinions"</a></li>]]></description>
-      <pubDate>Fri, 13 Nov 2026 15:17:50 -0500</pubDate>
-      <guid isPermaLink="false">tag:crumpyss.github.io,2026:20261113T151750-florida-ag-uthmeier-state-bump-stock-ban-violates-the-second</guid>
       <category>alert</category>
       <media:content url="https://crumpyss.github.io/2a-briefings/images/courtroom-gavel.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
       <media:thumbnail url="https://crumpyss.github.io/2a-briefings/images/courtroom-gavel.jpg" width="1200" height="630"/>
