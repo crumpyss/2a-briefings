@@ -5,7 +5,7 @@
     <link>https://youtube.com/johncrumpnews</link>
     <description>Factual Second Amendment news briefings: court cases, legislation, ATF/DOJ rulemaking. Material alerts as they break plus the daily digest, with sources.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jan 2027 07:59:07 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 18:41:07 -0500</lastBuildDate>
     <atom:link href="https://crumpyss.github.io/2a-briefings/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://crumpyss.github.io/2a-briefings/images/channel-logo.jpg</url>
@@ -14,6 +14,24 @@
       <width>144</width>
       <height>76</height>
     </image>
+    <item>
+      <title>LATE ALERT: Seventh Circuit vacates 110-month sentence after finding Kel-Tec Sub-2000 is not a National Firearms Act firearm</title>
+      <link>https://media.ca7.uscourts.gov/cgi-bin/OpinionsWeb/processWebInputExternal.pl?Submit=Display&amp;Path=Y2026/D12-23/C:23-2315:J:Scudder:aut:T:fnOp:N:3663403:S:0</link>
+      <description><![CDATA[<p class="feed-image"><img src="https://crumpyss.github.io/2a-briefings/images/courtroom-gavel.jpg" alt="Judge's gavel on a courtroom bench" width="1200" height="630"></p>
+<p><strong>Late alert:</strong> The Seventh Circuit issued this decision on Dec. 23, 2026. Crump Alerts did not report it at the time, and we are sending it now.</p>
+<p>On Dec. 23, 2026, the Seventh Circuit vacated Curtis Birner's 110-month prison sentence and sent his case back to the district court for resentencing. In its published opinion in <a href="https://media.ca7.uscourts.gov/cgi-bin/OpinionsWeb/processWebInputExternal.pl?Submit=Display&amp;Path=Y2026/D12-23/C:23-2315:J:Scudder:aut:T:fnOp:N:3663403:S:0">United States v. Birner, No. 23-2315</a>, the court held that the Kel-Tec Sub-2000 rifle Birner possessed is not a "firearm" under the National Firearms Act definition in <a href="https://www.govinfo.gov/content/pkg/USCODE-2024-title26/pdf/USCODE-2024-title26-subtitleE-chap53-subchapB-partI-sec5845.pdf">26 U.S.C. § 5845(a)</a>. News2A reported on the decision on Jan. 1, 2027.</p>
+<p>A jury in the Northern District of Indiana found Birner guilty of possessing a firearm as a convicted felon, in violation of <a href="https://www.govinfo.gov/content/pkg/USCODE-2024-title18/pdf/USCODE-2024-title18-partI-chap44-sec922.pdf">18 U.S.C. § 922(g)(1)</a>. The district court set his initial Sentencing Guidelines base offense level at 22, finding that the rifle was a "firearm" under § 5845(a) and that his prior Indiana intimidation conviction was a crime of violence.</p>
+<p>The court said Birner argued that the rifle does not meet that definition because its barrel is 16.25 inches long and the rifle is 30.5 inches long overall, and that the government conceded the point. The part of § 5845(a) discussed by the court covers rifles with barrels shorter than 16 inches, and weapons made from a rifle that, as modified, are shorter than 26 inches overall or have barrels shorter than 16 inches.</p>
+<p>Birner raised the issue for the first time on appeal. The court found that he had not waived it and reviewed it for plain error. It found the error plain and wrote: "Still, to prevail under the plain error standard, Birner must also show that this error affected his substantial rights and the fairness, integrity, or public reputation of the judicial proceedings. He has done so."</p>
+<p>Birner also argued that his prior intimidation conviction was not a crime of violence. The court did not decide that question. It said the question was debatable and wrote: "We leave the ultimate resolution for another case where our analysis is not confined by the standards of plain error review."</p>
+<p>Circuit Judge Scudder wrote the opinion for a panel that also included Circuit Judges Pryor and Maldonado. Birner appealed only his sentence, and the court vacated only the sentence. His conviction stands. The opinion decides a federal sentencing question about the National Firearms Act definition; it does not decide a Second Amendment issue.</p>]]></description>
+      <pubDate>Fri, 01 Jan 2027 18:41:06 -0500</pubDate>
+      <guid isPermaLink="false">tag:crumpyss.github.io,2027:20270101T184106-late-alert-seventh-circuit-vacates-110-month-sentence-after</guid>
+      <category>alert</category>
+      <media:content url="https://crumpyss.github.io/2a-briefings/images/courtroom-gavel.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+      <media:thumbnail url="https://crumpyss.github.io/2a-briefings/images/courtroom-gavel.jpg" width="1200" height="630"/>
+      <enclosure url="https://crumpyss.github.io/2a-briefings/images/courtroom-gavel.jpg" type="image/jpeg" length="61502"/>
+    </item>
     <item>
       <title>2A Daily Digest – Jan 1, 2027</title>
       <link>https://youtube.com/johncrumpnews</link>
@@ -2738,32 +2756,6 @@ Sources: Petition for Writ of Certiorari, Barnett v. Raoul (dated Dec. 4, 2026),
       <media:content url="https://crumpyss.github.io/2a-briefings/images/scotus-supreme-court-building.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
       <media:thumbnail url="https://crumpyss.github.io/2a-briefings/images/scotus-supreme-court-building.jpg" width="1200" height="630"/>
       <enclosure url="https://crumpyss.github.io/2a-briefings/images/scotus-supreme-court-building.jpg" type="image/jpeg" length="200938"/>
-    </item>
-    <item>
-      <title>Texas HB 1159 filed: proposed 'Do-Not-Sell Registry' would feed waiver names into NICS (proposal, not law)</title>
-      <link>https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&amp;Bill=HB1159</link>
-      <description><![CDATA[<p class="feed-image"><img src="https://crumpyss.github.io/2a-briefings/images/tx-state-seal.jpg" alt="Seal of the State of Texas" width="1200" height="630"></p>
-<p><strong>What's new (as of Nov. 16, 2026 ET):</strong> Texas Rep. Linda Garcia (D), House District 107, filed <a href="https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&amp;Bill=HB1159">HB 1159</a> on <strong>Nov. 13, 2026</strong> for the 90th Legislature, Regular Session. It would create a <strong>"Texas Do-Not-Sell Registry" for firearms</strong> run by the Texas Department of Public Safety (DPS). The bill has only been filed. It has not been referred to a committee and is <strong>not law</strong>.</p>
-<p><strong>What the introduced text would do:</strong></p>
-<ul>
-<li>A Texas resident 18 or older who is not already prohibited from having a firearm could sign a waiver of the right to buy or receive a firearm, either temporary (expires on the 180th day) or indefinite (ends only if revoked).</li>
-<li>Within 24 hours of receiving a waiver, DPS would decide whether it is valid. If it is, DPS would send the person's information to the FBI for the National Instant Criminal Background Check System (NICS), which would block firearm purchases and transfers while the waiver is in effect.</li>
-<li>DPS would also suspend the person's License to Carry, as applicable.</li>
-<li>Revocation could not be filed until the 30th day after a temporary waiver, or the 90th day after an indefinite one.</li>
-<li>The person could name a third party to be notified if they revoke the waiver or try to buy a firearm while it is in effect.</li>
-<li>Registry records would be confidential and exempt from the Texas Public Information Act, with limited disclosure such as to a law enforcement officer in connection with a prospective firearm transfer.</li>
-<li>The bill states that being on the registry does not by itself prohibit possessing a firearm under state law.</li>
-<li>Proposed effective date: Sept. 1, 2027. DPS would have until Sept. 1, 2028 to create the forms and the registry.</li>
-</ul>
-<p><strong>Why it matters:</strong> The bill is described as voluntary, but it would create a state list of Texans tied directly into the federal NICS background check system, with waiting periods before a person can get off it.</p>
-<p><strong>Sources:</strong> <a href="https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01159I.htm">HB 1159 introduced text (Texas Legislature Online)</a>; <a href="https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&amp;Bill=HB1159">HB 1159 bill history (Texas Legislature Online)</a>; <a href="https://legiscan.com/TX/bill/HB1159/2027">LegiScan HB 1159 status</a>.</p>
-<p><strong>Get the Crump Alerts app:</strong> <a href="https://apps.apple.com/us/app/crump-alerts/id6761013812">https://apps.apple.com/us/app/crump-alerts/id6761013812</a></p>]]></description>
-      <pubDate>Mon, 16 Nov 2026 09:34:38 -0500</pubDate>
-      <guid isPermaLink="false">tag:crumpyss.github.io,2026:20261116T093438-texas-hb-1159-filed-proposed-do-not-sell-registry-would-feed</guid>
-      <category>alert</category>
-      <media:content url="https://crumpyss.github.io/2a-briefings/images/tx-state-seal.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-      <media:thumbnail url="https://crumpyss.github.io/2a-briefings/images/tx-state-seal.jpg" width="1200" height="630"/>
-      <enclosure url="https://crumpyss.github.io/2a-briefings/images/tx-state-seal.jpg" type="image/jpeg" length="81051"/>
     </item>
   </channel>
 </rss>
