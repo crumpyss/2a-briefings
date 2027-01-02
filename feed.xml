@@ -5,7 +5,7 @@
     <link>https://youtube.com/johncrumpnews</link>
     <description>Factual Second Amendment news briefings: court cases, legislation, ATF/DOJ rulemaking. Material alerts as they break plus the daily digest, with sources.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jan 2027 18:41:07 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 21:43:09 -0500</lastBuildDate>
     <atom:link href="https://crumpyss.github.io/2a-briefings/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://crumpyss.github.io/2a-briefings/images/channel-logo.jpg</url>
@@ -14,6 +14,23 @@
       <width>144</width>
       <height>76</height>
     </image>
+    <item>
+      <title>House Democrats propose rules package that would set up floor vote on H.R. 8, the Universal Background Checks Act</title>
+      <link>https://democrats-rules.house.gov/sites/evo-subsites/democrats-rules.house.gov/files/documents/bills-119hres5.pdf</link>
+      <description><![CDATA[<p class="feed-image"><img src="https://crumpyss.github.io/2a-briefings/images/us-capitol-west-front.jpg" alt="U.S. Capitol, west front" width="1200" height="630"></p>
+<p>House Democrats released their proposed rules package for the 120th Congress, H. Res. 5, on Jan. 1, 2027. The <a href="https://democrats-rules.house.gov/sites/evo-subsites/democrats-rules.house.gov/files/documents/bills-119hres5.pdf">proposed resolution</a> would set the House floor procedures for 25 bills and resolutions, including H.R. 8, listed in the <a href="https://democrats-rules.house.gov/sites/evo-subsites/democrats-rules.house.gov/files/documents/bills-119hres5-sxs.pdf">section-by-section analysis</a> as the "Universal Background Checks Act."</p>
+<p>Section 5(k) of the resolution says: "Upon adoption of this resolution it shall be in order to consider in the House any bill specified in subsection (l)." Section 5(l)(16) lists "The bill (H.R. 8) to require a background check for every firearm sale." Under section 5(k), points of order against consideration of these bills and against their provisions are waived. The House would move to a final vote, with only one hour of debate, divided equally between the Majority Leader and the Minority Leader or their designees, and one motion to recommit. The section-by-section analysis describes this as a "closed rule." The provision sets no specific date for considering H.R. 8.</p>
+<p>The Office of the Clerk has posted the <a href="https://docs.house.gov/billsthisweek/20261228/BILLS-119hr8.pdf">120th Congress text of the bill</a>, which names Mr. Frost and leaves the bill number blank. It would amend 18 U.S.C. § 922 so that, with exceptions, a person who is not a licensed importer, manufacturer or dealer could transfer a firearm to another unlicensed person only after a licensee first took possession of the firearm to carry out the federal background check process.</p>
+<p>The draft bill's exceptions include certain law enforcement and military transfers, loans and gifts between specified family members, transfers to an estate or trust by operation of law after a death, and certain temporary transfers, such as at a shooting range or while the transferor is present. The draft would also add the new transfer provision to the list in 18 U.S.C. § 924(a)(5), under which a knowing violation is punishable by a fine, imprisonment for not more than one year, or both (<a href="https://www.govinfo.gov/content/pkg/USCODE-2024-title18/pdf/USCODE-2024-title18-partI-chap44-sec924.pdf">current 18 U.S.C. § 924</a>). These amendments would take effect 180 days after enactment.</p>
+<p><a href="https://www.rollcall.com/2027/01/01/house-rules-package-reflects-democrats-priorities-on-oversight-legislation-conduct">Roll Call reported</a> on Jan. 1 that Democrats plan to take up the rules package after the expected election of the Speaker and the swearing-in of members when the new Congress begins on Sunday, Jan. 3, 2027. The posted copy of the rules package also leaves its resolution number blank.</p>
+<p>In posts on X on Jan. 1, Gun Owners of America (GOA) called H.R. 8 a <a href="https://x.com/GunOwners/status/2139171475412127747">"de facto gun registration bill"</a> and said it would score <a href="https://x.com/GunOwners/status/2139172535518240822">votes in favor of H. Res. 5 as anti-gun</a>. The registration description is GOA's claim. Section 3(c) of the draft bill states that nothing in the act or its amendments shall be construed to "authorize the establishment, directly or indirectly, of a national firearms registry."</p>]]></description>
+      <pubDate>Fri, 01 Jan 2027 21:43:09 -0500</pubDate>
+      <guid isPermaLink="false">tag:crumpyss.github.io,2027:20270101T214309-house-democrats-propose-rules-package-that-would-set-up-floo</guid>
+      <category>alert</category>
+      <media:content url="https://crumpyss.github.io/2a-briefings/images/us-capitol-west-front.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+      <media:thumbnail url="https://crumpyss.github.io/2a-briefings/images/us-capitol-west-front.jpg" width="1200" height="630"/>
+      <enclosure url="https://crumpyss.github.io/2a-briefings/images/us-capitol-west-front.jpg" type="image/jpeg" length="157809"/>
+    </item>
     <item>
       <title>LATE ALERT: Seventh Circuit vacates 110-month sentence after finding Kel-Tec Sub-2000 is not a National Firearms Act firearm</title>
       <link>https://media.ca7.uscourts.gov/cgi-bin/OpinionsWeb/processWebInputExternal.pl?Submit=Display&amp;Path=Y2026/D12-23/C:23-2315:J:Scudder:aut:T:fnOp:N:3663403:S:0</link>
@@ -2735,23 +2752,6 @@ Sources: Petition for Writ of Certiorari, Barnett v. Raoul (dated Dec. 4, 2026),
 <p><strong>Get the Crump Alerts app:</strong> <a href="https://apps.apple.com/us/app/crump-alerts/id6761013812">https://apps.apple.com/us/app/crump-alerts/id6761013812</a></p>]]></description>
       <pubDate>Mon, 16 Nov 2026 10:12:36 -0500</pubDate>
       <guid isPermaLink="false">tag:crumpyss.github.io,2026:20261116T101236-scotus-denies-cert-in-novotny-v-moore-maryland-sensitive-pla</guid>
-      <category>alert</category>
-      <media:content url="https://crumpyss.github.io/2a-briefings/images/scotus-supreme-court-building.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-      <media:thumbnail url="https://crumpyss.github.io/2a-briefings/images/scotus-supreme-court-building.jpg" width="1200" height="630"/>
-      <enclosure url="https://crumpyss.github.io/2a-briefings/images/scotus-supreme-court-building.jpg" type="image/jpeg" length="200938"/>
-    </item>
-    <item>
-      <title>SCOTUS denies cert in Novotny v. Moore: Maryland 'sensitive places' carry bans stand; Thomas signals interest in narrower case</title>
-      <link>https://www.supremecourt.gov/orders/courtorders/111626zor_cb7d.pdf</link>
-      <description><![CDATA[<p class="feed-image"><img src="https://crumpyss.github.io/2a-briefings/images/scotus-supreme-court-building.jpg" alt="U.S. Supreme Court building, Washington, D.C." width="1200" height="630"></p>
-<p><strong>What's new (Nov. 16, 2026):</strong> The U.S. Supreme Court today <strong>denied certiorari</strong> in <a href="https://www.supremecourt.gov/docket/docketfiles/html/public/25-1324.html">Novotny, et al. v. Moore, Governor of Maryland, et al., No. 25-1324</a>, the challenge to Maryland's "sensitive places" carry bans. The Court will not hear the case, so the Fourth Circuit's decision upholding the restrictions stands and the Maryland bans remain in effect.</p>
-<p><strong>What Maryland bans:</strong> As described in the order, Maryland law bars carrying a firearm at public demonstrations, on mass transit, in places of amusement, in healthcare facilities, at locations that sell alcohol for onsite consumption, and on tens of thousands of acres of state park and forest land. The Fourth Circuit upheld these restrictions in Kipke v. Moore, 165 F. 4th 194 (2026).</p>
-<p><strong>Justice Thomas's statement:</strong> Justice Thomas wrote a statement respecting the denial. He said he is "skeptical" that each Maryland law is consistent with the nation's historical tradition of firearm regulation, but agreed with the denial because "the breadth of petitioners' challenge would complicate our review." He wrote that "in an appropriate and more narrowly focused case" the Court "should consider the scope of States' authority to ban firearms in 'sensitive places,'" and that he harbors "serious doubts" that historical tradition supports many of these sweeping restrictions. He also pointed to similar location bans in New Jersey, New York, California, Illinois and Hawaii.</p>
-<p><strong>Why it matters:</strong> Maryland's carry bans stay in force for now, but Justice Thomas signaled that a narrower sensitive-places challenge could get a hearing.</p>
-<p><strong>Sources:</strong> <a href="https://www.supremecourt.gov/orders/courtorders/111626zor_cb7d.pdf">Supreme Court order list, Nov. 16, 2026 (No. 25-1324 and Statement of Thomas, J.)</a>; <a href="https://www.supremecourt.gov/docket/docketfiles/html/public/25-1324.html">Supreme Court docket 25-1324</a>.</p>
-<p><strong>Get the Crump Alerts app:</strong> <a href="https://apps.apple.com/us/app/crump-alerts/id6761013812">https://apps.apple.com/us/app/crump-alerts/id6761013812</a></p>]]></description>
-      <pubDate>Mon, 16 Nov 2026 10:11:01 -0500</pubDate>
-      <guid isPermaLink="false">tag:crumpyss.github.io,2026:20261116T101101-scotus-denies-cert-in-novotny-v-moore-maryland-sensitive-pla</guid>
       <category>alert</category>
       <media:content url="https://crumpyss.github.io/2a-briefings/images/scotus-supreme-court-building.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
       <media:thumbnail url="https://crumpyss.github.io/2a-briefings/images/scotus-supreme-court-building.jpg" width="1200" height="630"/>
